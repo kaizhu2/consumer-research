@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>消费板块研究终端 v4 · Consumer Sector Investment Terminal</title>
+<meta name="description" content="A+H 119家消费行业专业研究与投资决策终端 v4：Yahoo Finance一致预期、近12M真实回购总股东回报、销售费用率/合同负债防雷、出海营收敞口、一线房价/海关出口与41期社零分项（已并入宏观页）、八大子行业定量结论与119股买方一页纸。仅供研究参考，不构成投资建议。">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./shared/unified-ui.css">
+<script src="./shared/unified-echarts.js"></script>
+  <link rel="stylesheet" href="./colorscheme.css">
+  <script src="./colorscheme.js"></script>
+</head>
+<body>
+<header>
+  <div class="hd">
+    <div class="hd-r1">
+      <a class="logo" href="https://kaizhu2.github.io/workbuddy/" target="_blank" rel="noopener" title="返回港股研究终端"><i></i>HK RESEARCH DESK <span>消费板块研究</span></a>
+      <nav id="nav"></nav>
+      <div class="sp"></div>
+      <div class="updbar">
+        <button id="refreshBtn" class="btn-update" title="重新加载最新数据"><span class="ring"></span><span class="tx">更新</span></button>
+        <div class="upd-msg" id="updMsg"></div>
+      </div>
+    </div>
+    <div class="hd-r2"><span class="hdmeta" id="hdmeta"></span></div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="view-wrap" id="view"></div>
+  <footer><div class="fhd">消费板块研究 · Consumer Sector Research</div></footer>
+</div>
+<script>
+(function(){
+  var q = location.search.indexOf('fresh=') >= 0 ? '?t=' + Date.now() : '';
+  document.write('<script src="./data/sector_data.js' + q + '"><\/script>');
+})();
+</script>
+<script src="./vendor/echarts.min.js"></script>
+<script src="./ec.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
